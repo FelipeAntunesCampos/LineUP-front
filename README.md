@@ -5,8 +5,8 @@ Feito em HTML, CSS e JavaScript puro — não precisa instalar nada nem rodar bu
 
 ## Como rodar
 
-1. Suba o backend (`npm run dev` no LineUP-back) — por padrão em `http://localhost:3000`.
-2. Se a API estiver em outro endereço, altere `API_URL` em `js/config.js`.
+1. O front já usa a API publicada em `https://lineup-api-4uep.onrender.com` (no plano gratuito do Render, a primeira requisição pode demorar alguns segundos enquanto a API acorda).
+2. Para usar o backend local (`npm run dev` no LineUP-back, em `http://localhost:3000`), altere `API_URL` em `js/config.js`.
 3. Abra o `index.html` no navegador (ou use a extensão **Live Server** do VS Code).
 
 ### Modo demonstração (sem backend)
